@@ -1,0 +1,73 @@
+.
+├── app
+│   └── ingestion
+│       └── extract.py
+├── backend-structure.txt
+├── data
+│   ├── chunks
+│   │   ├── cleaned_chunks.json
+│   │   └── smart_chunks.json
+│   ├── processed
+│   │   └── documents.json
+│   └── raw_pdfs
+│       └── class-6
+│           ├── english
+│           │   ├── chapter1_Fables and Folk Tales.pdf
+│           │   ├── chapter2_Friendship.pdf
+│           │   ├── chapter3_Nurturing Nature.pdf
+│           │   ├── chapter4_Sports and Wellness.pdf
+│           │   ├── chapter5_Culture and Tradition.pdf
+│           │   └── contents.pdf
+│           ├── maths
+│           │   ├── chapter10_The Other Side of Zero.pdf
+│           │   ├── chapter1_Patterns in Mathematics.pdf
+│           │   ├── chapter2_Lines and Angles.pdf
+│           │   ├── chapter3_Number Play.pdf
+│           │   ├── chapter4_Data Handling and Presentation.pdf
+│           │   ├── chapter5_Prime Time.pdf
+│           │   ├── chapter6_Perimeter and Area.pdf
+│           │   ├── chapter7_Fractions.pdf
+│           │   ├── chapter8_Playing with Constructions.pdf
+│           │   ├── chapter9_Symmetry.pdf
+│           │   └── contents.pdf
+│           ├── science
+│           │   ├── chapter10_Living Creatures exploring their Charactestics.pdf
+│           │   ├── chapter11_Nature's Treasures.pdf
+│           │   ├── chapter12_Beyond Earth.pdf
+│           │   ├── chapter1_The Wonderful World of Science.pdf
+│           │   ├── chapter2_Diversity in the Living World.pdf
+│           │   ├── chapter3_Mindful Eating A Path to a Healthy Body.pdf
+│           │   ├── chapter4_Exploring Magnets.pdf
+│           │   ├── chapter5_Measurement of Length and Motion.pdf
+│           │   ├── chapter6_Materials Around Us.pdf
+│           │   ├── chapter7_Temperature and its Measurement.pdf
+│           │   ├── chapter8_A Journey through States of Water.pdf
+│           │   ├── chapter9_Methods of Separation in Everyday Life.pdf
+│           │   └── contents.pdf
+│           └── social
+│               ├── chapter10_Grassroots Democracy - Part 1 Governance.pdf
+│               ├── chapter11_Grassroots Democracy - Part 2 Local Government in Rural Areas.pdf
+│               ├── chapter12_Grassroots Democracy - Part 3 Local Government in Urban Areas.pdf
+│               ├── chapter13_The Value of Work.pdf
+│               ├── chapter14_Economic Activities Around Us.pdf
+│               ├── chapter1_Locating Places on the Earth.pdf
+│               ├── chapter2_Oceans and Continents.pdf
+│               ├── chapter3_Landforms and Life.pdf
+│               ├── chapter4_Timeline and Sources of History.pdf
+│               ├── chapter5_India, That Is Bharat.pdf
+│               ├── chapter6_The Beginnings of Indian Civilisation.pdf
+│               ├── chapter7_India's Cultural Roots.pdf
+│               ├── chapter8_Unity in Diversity, or 'Many in the One'.pdf
+│               ├── chapter9_Family and Community.pdf
+│               ├── contents.pdf
+│               └── glossary.pdf
+├── main.py
+├── requirements.txt
+└── scripts
+    ├── chunk_documents.py
+    ├── clean_chunks.py
+    ├── embed_chunks.py
+    ├── rag_chat.py
+    └── test_retrieval.py
+
+13 directories, 58 files

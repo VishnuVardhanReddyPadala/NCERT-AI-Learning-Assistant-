@@ -1,0 +1,30 @@
+.
+├── README.md
+├── eslint.config.js
+├── frontend-structure.txt
+├── index.html
+├── package-lock.json
+├── package.json
+├── public
+│   ├── favicon.svg
+│   └── icons.svg
+├── src
+│   ├── App.css
+│   ├── App.jsx
+│   ├── assets
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   ├── components
+│   │   └── Navbar.jsx
+│   ├── index.css
+│   ├── main.jsx
+│   └── pages
+│       ├── AskAI.jsx
+│       ├── Flashcards.jsx
+│       ├── Home.jsx
+│       ├── QA.jsx
+│       └── Quiz.jsx
+└── vite.config.js
+
+6 directories, 22 files
