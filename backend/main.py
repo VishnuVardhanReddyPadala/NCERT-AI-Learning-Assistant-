@@ -279,7 +279,7 @@ QUESTION:
 {question}
 
 RULES:
--Give Detailed answer to the question based on the following retrieved chunks from NCERT textbooks.
+-Give Detailed answer to the question based on the following retrieved   chunks from NCERT textbooks.
 - Be direct and easy to understand
 - Use simple educational language
 - No long introductions

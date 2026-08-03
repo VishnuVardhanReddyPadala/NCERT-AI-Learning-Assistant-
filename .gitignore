@@ -1,0 +1,57 @@
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+*.local
+
+# =========================
+# AI / Vector DB / ML
+# =========================
+backend/chroma_db/
+chroma/
+chromadb/
+faiss_index/
+*.faiss
+*.pkl
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+coverage/
+htmlcov/

@@ -1,5 +1,5 @@
 import chromadb
-
+import os
 from openai import OpenAI
 from sentence_transformers import SentenceTransformer
 
@@ -8,7 +8,7 @@ from sentence_transformers import SentenceTransformer
 # =========================
 
 client_openrouter = OpenAI(
-    api_key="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",
+    api_key = os.getenv("OPENROUTER_API_KEY"),
     base_url="https://openrouter.ai/api/v1"
 )
 

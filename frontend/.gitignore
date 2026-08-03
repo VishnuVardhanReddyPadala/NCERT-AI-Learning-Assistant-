@@ -86,3 +86,7 @@ htmlcov/
 tmp/
 temp/
 *.tmp
+
+
+.env
+.env.*
