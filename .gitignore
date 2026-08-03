@@ -21,7 +21,10 @@ ENV/
 # =========================
 .env
 .env.*
+*.env
 *.local
+!.env.example
+!*/.env.example
 
 # =========================
 # AI / Vector DB / ML
@@ -37,6 +40,7 @@ faiss_index/
 # Node / React
 # =========================
 node_modules/
+.next/
 dist/
 dist-ssr/
 build/
